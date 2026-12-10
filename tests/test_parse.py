@@ -18,3 +18,11 @@ def test_ocr_marks_between_digits_become_a_decimal_point():
     assert normalise_number_text("161-2 mm ±0.05").startswith("161.2")
     assert normalise_number_text("303,0mm±0.05").startswith("303.0")
     assert "-" in normalise_number_text("PN-24115")
+
+
+def test_title_is_segmented_against_the_training_vocabulary():
+    from quotecheck.parse import segment_title
+
+    assert segment_title("BEARINGHOUSING") == "BEARING HOUSING"
+    assert segment_title("MOUNTINGBRACKET") == "MOUNTING BRACKET"
+    assert segment_title("NOTAPARTNAME") is None

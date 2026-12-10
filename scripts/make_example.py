@@ -28,7 +28,7 @@ def main(index: int = 0) -> None:
             "quantity": read.quantity,
             "dimensions": [d.to_dict() for d in read.dimensions],
             "surface_finish": read.surface_finish,
-            "confidence": read.confidence,
+            "confidence": {k: round(v, 3) for k, v in read.confidence.items()},
         },
         "quotation": {
             "unit_price_gbp": quotation.unit_price_gbp,

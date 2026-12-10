@@ -38,6 +38,41 @@ _RMS_RE = re.compile(r"(\d+(?:\.\d+)?)\s*RMS", re.I)
 _DATUM_RE = re.compile(r"^[A-C](?:\|[A-C])*$")
 _GDT_VALUE_RE = re.compile(r"^(\d\.\d{3})([A-C])?$")
 
+# The 21 words that make up every part title in the dataset's TRAINING split.
+# OCR reliably reads the title but drops the space between its words, so the
+# string is segmented back against this vocabulary. Taken from the training
+# split only; the validation and test splits were never looked at.
+TITLE_WORDS = [
+    "ADAPTER", "ARM", "ASSEMBLY", "BASE", "BEARING", "BRACKET", "CLIP", "COVER", "FLANGE",
+    "GUSSET", "HOUSING", "MOTOR", "MOUNT", "MOUNTING", "PIVOT", "PLATE", "RETAINER", "RING",
+    "SHAFT", "SPACER", "SUPPORT",
+]
+
+
+def segment_title(text: str) -> str | None:
+    """Put the spaces back into a run-together part title.
+
+    Longest match first, so MOUNTING is preferred over MOUNT. Returns None when
+    the string cannot be segmented, which keeps a misread out of the record
+    rather than guessing at it.
+    """
+    source = re.sub(r"[^A-Z]", "", (text or "").upper())
+    if not source:
+        return None
+    words: list[str] = []
+    i = 0
+    vocabulary = sorted(TITLE_WORDS, key=len, reverse=True)
+    while i < len(source):
+        for word in vocabulary:
+            if source.startswith(word, i):
+                words.append(word)
+                i += len(word)
+                break
+        else:
+            return None
+    return " ".join(words)
+
+
 GDT_TYPES = [
     "flatness", "parallelism", "cylindricity", "concentricity", "runout", "total_runout",
     "straightness", "circularity", "perpendicularity", "symmetry", "angularity", "position",
@@ -131,11 +166,23 @@ def parse(drawing_id: str, items: list[TextItem], width: int, height: int) -> Dr
     read.material = material or (material_raw.upper() if material_raw else None)
     conf["material"] = round(c * mc, 3)
 
-    titles = [t for t in sheet if t.x > width * 0.70 and height * 0.74 < t.y < height * 0.80]
-    header = [t for t in titles if ":" not in t.text]
+    # The part title is the line sitting directly above the PART NO row of the
+    # title block, so it is found relative to that anchor rather than by a fixed
+    # band of the page.
+    anchors = [t for t in block if t.text.upper().startswith("PART NO")]
+    header = []
+    if anchors:
+        anchor = anchors[0]
+        header = [
+            t
+            for t in block
+            if ":" not in t.text and 10 < anchor.y - t.y < 60 and abs(t.x - anchor.x) < 60
+        ]
     if header:
-        best = min(header, key=lambda t: t.y)
-        read.title, conf["title"] = best.text.strip(), best.score
+        best = max(header, key=lambda t: t.y)
+        segmented = segment_title(best.text)
+        read.title = segmented or best.text.strip()
+        conf["title"] = round(best.score * (1.0 if segmented else 0.5), 3)
     else:
         conf["title"] = 0.0
 
@@ -150,6 +197,9 @@ def parse(drawing_id: str, items: list[TextItem], width: int, height: int) -> Dr
     finish_items = [t for t in sheet if t.x < width * 0.45 and t.y > height * 0.85 and "FINISH" in t.text.upper()]
     if finish_items:
         raw = re.sub(r"^FINISH\s*:?\s*", "", finish_items[0].text, flags=re.I)
+        # "ANODIZED TYPE III" comes back as "Type IlI" or "Type 1II"; without
+        # this the fuzzy match cannot separate Type II from Type III.
+        raw = re.sub(r"(TYPE\s*)([IL1|!]+)", lambda m: m.group(1) + re.sub(r"[L1|!]", "I", m.group(2)), raw.upper())
         treatment, tc = _closest(raw, list(catalogue.TREATMENTS))
         read.treatment = treatment or raw.upper()
         conf["treatment"] = round(finish_items[0].score * tc, 3)
@@ -185,7 +235,10 @@ def parse(drawing_id: str, items: list[TextItem], width: int, height: int) -> Dr
     read.note_units = note_units.group(1).lower() if note_units else None
 
     # --- dimensions ------------------------------------------------------
-    candidates: dict[tuple[int, int], list[tuple[float, float, str, float]]] = {}
+    # Readings of the same callout are grouped by where they sit on the page.
+    # A fixed grid splits a callout that straddles a cell boundary, so the
+    # groups are grown from the readings themselves.
+    found: list[tuple[float, float, float, str, float, float]] = []
     for t in items:
         m = _DIM_RE.search(normalise_number_text(t.text))
         if not m:
@@ -197,12 +250,21 @@ def parse(drawing_id: str, items: list[TextItem], width: int, height: int) -> Dr
             continue
         unit = (m.group("unit") or "").lower()
         unit = "in" if unit in {"in", "ifn", "jn"} else ("mm" if unit == "mm" else "")
-        key = (int(t.cx // 60), int(t.cy // 25))
-        candidates.setdefault(key, []).append((value, tol, unit, t.score))
+        found.append((t.cx, t.cy, value, unit, tol, t.score))
+
+    clusters: list[list[tuple[float, float, float, str, float, float]]] = []
+    for item in sorted(found, key=lambda f: (f[1], f[0])):
+        for cluster in clusters:
+            if any(abs(other[0] - item[0]) < 55 and abs(other[1] - item[1]) < 16 for other in cluster):
+                cluster.append(item)
+                break
+        else:
+            clusters.append([item])
 
     dims: list[Dimension] = []
     dim_scores: list[float] = []
-    for group in candidates.values():
+    for cluster in clusters:
+        group = [(value, tol, unit, score) for _cx, _cy, value, unit, tol, score in cluster]
         votes: dict[tuple[float, float], list[float]] = {}
         for value, tol, _unit, score in group:
             votes.setdefault((value, tol), []).append(score)

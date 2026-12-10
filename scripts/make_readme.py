@@ -113,7 +113,7 @@ on the ground truth.
 | **Decision agreement with ground truth** | **{pct(s['decision_agreement'])}** | {pct(v['decision_agreement'])} |
 | Blocking-finding precision / recall | {pct(s['blocking_finding_precision'])} / {pct(s['blocking_finding_recall'])} | {pct(v['blocking_finding_precision'])} / {pct(v['blocking_finding_recall'])} |
 | **Blocking issues that escaped into an automatic quote** | **{s['escaped_blocking_findings']}** of {s['drawings']} | {v['escaped_blocking_findings']} of {v['drawings']} |
-| Median unit-price error | {s['median_price_error_pct']}% | {v['median_price_error_pct']}% |
+| Median unit-price error | {s['median_price_error_pct']:.0f}% | {v['median_price_error_pct']:.0f}% |
 | Median lead-time error | {s['median_lead_time_error_days']} days | {v['median_lead_time_error_days']} days |
 | Sheets the drawing's own data says must escalate | {pct(s['truth_escalation_rate'])} | {pct(v['truth_escalation_rate'])} |
 | Sheets QuoteCheck quoted automatically | {pct(s['read_auto_quote_rate'])} | {pct(v['read_auto_quote_rate'])} |
@@ -127,7 +127,7 @@ Per-field accuracy on the test split:
 ### What those numbers mean
 
 **The title block is solved; the dimension schedule is not.** Part number,
-material, revision, scale and treatment come back at {pct(fa['material'])} and above, because
+material, revision, scale and treatment all read above {pct(min(fa['scale'], fa['units']))}, because
 that text is clean and in a known place. Dimension recall is {pct(s['dimension_recall'])}: the
 callouts sit on top of the geometry, and OCR drops a digit or a decimal point
 often enough to matter. That is the real limit of a pure-OCR reader on

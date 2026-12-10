@@ -1,0 +1,2084 @@
+{
+  "split": "test",
+  "summary": {
+    "drawings": 60,
+    "field_accuracy": {
+      "part_number": 1.0,
+      "title": 1.0,
+      "material": 1.0,
+      "revision": 1.0,
+      "scale": 0.9833,
+      "units": 0.95,
+      "treatment": 0.9167,
+      "quantity": 1.0
+    },
+    "field_accuracy_overall": 0.9812,
+    "all_fields_correct": 0.85,
+    "all_fields_correct_top_confidence_fifth": 1.0,
+    "dimension_recall": 0.4406,
+    "dimension_precision": 0.7921,
+    "surface_finish_recall": 0.7714,
+    "gdt_frame_recall": 0.8163,
+    "blocking_finding_precision": 0.831,
+    "blocking_finding_recall": 0.7763,
+    "decision_agreement": 0.8333,
+    "truth_escalation_rate": 0.8333,
+    "read_auto_quote_rate": 0.0333,
+    "escaped_blocking_findings": 1,
+    "median_price_error_pct": 65.735,
+    "median_price_error_pct_auto_quoted": 78.1,
+    "median_lead_time_error_days": 1.0
+  },
+  "rows": [
+    {
+      "drawing_id": "drawing_0166",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9585,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 4,
+      "dimensions_read": 2,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 23.441,
+      "read_price": 641.21,
+      "truth_price": 837.54,
+      "lead_time_error_days": 78
+    },
+    {
+      "drawing_id": "drawing_0373",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": false,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.8745,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 3,
+      "finish_recalled": 2,
+      "finish_expected": 3,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 93.879,
+      "read_price": 583.77,
+      "truth_price": 9536.6,
+      "lead_time_error_days": 64
+    },
+    {
+      "drawing_id": "drawing_0464",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9612,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 7,
+      "dimensions_read": 3,
+      "finish_recalled": 2,
+      "finish_expected": 3,
+      "gdt_frames_read": 4,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 83.961,
+      "read_price": 9622.1,
+      "truth_price": 59991.73,
+      "lead_time_error_days": 2
+    },
+    {
+      "drawing_id": "drawing_0571",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9403,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 5,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 83.363,
+      "read_price": 4445.38,
+      "truth_price": 26719.33,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0565",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9438,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 3,
+      "finish_recalled": 2,
+      "finish_expected": 3,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 11.987,
+      "read_price": 2238.64,
+      "truth_price": 2543.53,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0103",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.8832,
+      "dimensions_recalled": 0,
+      "dimensions_expected": 5,
+      "dimensions_read": 0,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "NO_DIMENSIONS_READ"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 98.966,
+      "read_price": 215.96,
+      "truth_price": 20881.27,
+      "lead_time_error_days": 5
+    },
+    {
+      "drawing_id": "drawing_0585",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": false,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.9545,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 3,
+      "dimensions_read": 3,
+      "finish_recalled": 0,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 5.48,
+      "read_price": 3662.12,
+      "truth_price": 3874.42,
+      "lead_time_error_days": 2
+    },
+    {
+      "drawing_id": "drawing_0081",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": false,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.7969,
+      "dimensions_recalled": 0,
+      "dimensions_expected": 3,
+      "dimensions_read": 0,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "NO_DIMENSIONS_READ",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 95.453,
+      "read_price": 220.46,
+      "truth_price": 4848.58,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0296",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9445,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 7,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 91.683,
+      "read_price": 314.39,
+      "truth_price": 3780.05,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0233",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.959,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 5,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 69.958,
+      "read_price": 732.6,
+      "truth_price": 2438.61,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0046",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9588,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 5,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 61.678,
+      "read_price": 1637.3,
+      "truth_price": 4272.51,
+      "lead_time_error_days": 170
+    },
+    {
+      "drawing_id": "drawing_0071",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9563,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 8,
+      "dimensions_read": 5,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 97.738,
+      "read_price": 6984.15,
+      "truth_price": 3532.02,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0196",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9661,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 5,
+      "dimensions_read": 2,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 1,
+      "read_decision": "auto_quote",
+      "truth_decision": "auto_quote",
+      "read_blocking": [],
+      "truth_blocking": [],
+      "price_error_pct": 92.265,
+      "read_price": 758.21,
+      "truth_price": 9802.65,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0370",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9628,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 3,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 76.419,
+      "read_price": 1144.35,
+      "truth_price": 4852.77,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0300",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9548,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 6,
+      "dimensions_read": 5,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "MATERIAL_NOT_APPROVED",
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "MATERIAL_NOT_APPROVED",
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 70.11,
+      "read_price": 987.87,
+      "truth_price": 3305.03,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0080",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9628,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 3,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "MATERIAL_NOT_APPROVED"
+      ],
+      "truth_blocking": [
+        "MATERIAL_NOT_APPROVED"
+      ],
+      "price_error_pct": 90.625,
+      "read_price": 310.89,
+      "truth_price": 3316.1,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0387",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9558,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 8,
+      "dimensions_read": 4,
+      "finish_recalled": 0,
+      "finish_expected": 2,
+      "gdt_frames_read": 4,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 33.741,
+      "read_price": 4342.23,
+      "truth_price": 6553.37,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0127",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9521,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 3,
+      "dimensions_read": 1,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 4,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 50.345,
+      "read_price": 433.15,
+      "truth_price": 872.32,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0549",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9755,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 4,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "auto_quote",
+      "truth_decision": "escalate",
+      "read_blocking": [],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 63.935,
+      "read_price": 378.99,
+      "truth_price": 1050.85,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0470",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9603,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 5,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 63.177,
+      "read_price": 726.11,
+      "truth_price": 1971.89,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0044",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": false,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.9314,
+      "dimensions_recalled": 0,
+      "dimensions_expected": 5,
+      "dimensions_read": 2,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 87.232,
+      "read_price": 198.62,
+      "truth_price": 1555.56,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0270",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9427,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 8,
+      "dimensions_read": 5,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 63.088,
+      "read_price": 3152.85,
+      "truth_price": 1933.22,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0352",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9644,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 7,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 97.843,
+      "read_price": 49.46,
+      "truth_price": 2292.5,
+      "lead_time_error_days": 412
+    },
+    {
+      "drawing_id": "drawing_0367",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9521,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 5,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 4,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [],
+      "truth_blocking": [],
+      "price_error_pct": 61.846,
+      "read_price": 1056.32,
+      "truth_price": 2768.59,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0099",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9556,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 4,
+      "dimensions_read": 3,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 77.803,
+      "read_price": 2064.83,
+      "truth_price": 9302.21,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0389",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9567,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 4,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 80.756,
+      "read_price": 126.93,
+      "truth_price": 659.57,
+      "lead_time_error_days": 71
+    },
+    {
+      "drawing_id": "drawing_0094",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9543,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 5,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING"
+      ],
+      "price_error_pct": 69.782,
+      "read_price": 178.3,
+      "truth_price": 590.05,
+      "lead_time_error_days": 28
+    },
+    {
+      "drawing_id": "drawing_0593",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9512,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 8,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 36.936,
+      "read_price": 6447.26,
+      "truth_price": 4708.24,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0344",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9454,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 5,
+      "dimensions_read": 5,
+      "finish_recalled": 0,
+      "finish_expected": 2,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "MATERIAL_NOT_APPROVED",
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "MATERIAL_NOT_APPROVED",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 27.893,
+      "read_price": 2199.19,
+      "truth_price": 1719.56,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0220",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9667,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 7,
+      "dimensions_read": 4,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 30.073,
+      "read_price": 3033.09,
+      "truth_price": 4337.48,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0159",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9589,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 95.667,
+      "read_price": 259.75,
+      "truth_price": 5995.25,
+      "lead_time_error_days": 705
+    },
+    {
+      "drawing_id": "drawing_0576",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9664,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 7,
+      "dimensions_read": 4,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 6.353,
+      "read_price": 1737.44,
+      "truth_price": 1855.3,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0348",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9545,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 3,
+      "dimensions_read": 3,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 0.66,
+      "read_price": 928.67,
+      "truth_price": 934.84,
+      "lead_time_error_days": 2
+    },
+    {
+      "drawing_id": "drawing_0590",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9567,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 8,
+      "dimensions_read": 5,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 24.774,
+      "read_price": 16776.94,
+      "truth_price": 22302.12,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0163",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9524,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 4,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 67.535,
+      "read_price": 304.5,
+      "truth_price": 937.94,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0006",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9501,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 4,
+      "dimensions_read": 2,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [],
+      "truth_blocking": [],
+      "price_error_pct": 88.772,
+      "read_price": 268.34,
+      "truth_price": 2390.0,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0284",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9471,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 3,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 0.336,
+      "read_price": 4062.14,
+      "truth_price": 4075.84,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0459",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9618,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 3,
+      "dimensions_read": 1,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 63.607,
+      "read_price": 229.54,
+      "truth_price": 630.73,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0225",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9551,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 3,
+      "dimensions_read": 2,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 36.064,
+      "read_price": 569.41,
+      "truth_price": 890.59,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0429",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9246,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 5,
+      "dimensions_read": 3,
+      "finish_recalled": 0,
+      "finish_expected": 1,
+      "gdt_frames_read": 4,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 14.807,
+      "read_price": 2418.6,
+      "truth_price": 2106.67,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0592",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.939,
+      "dimensions_recalled": 5,
+      "dimensions_expected": 8,
+      "dimensions_read": 6,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 0.112,
+      "read_price": 22739.45,
+      "truth_price": 22765.01,
+      "lead_time_error_days": 3
+    },
+    {
+      "drawing_id": "drawing_0203",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9535,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 8,
+      "dimensions_read": 5,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 16.145,
+      "read_price": 89867.75,
+      "truth_price": 77375.31,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0574",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9358,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 6,
+      "dimensions_read": 5,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_NOT_PERMITTED"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_NOT_PERMITTED"
+      ],
+      "price_error_pct": 210.717,
+      "read_price": 12913.88,
+      "truth_price": 4156.15,
+      "lead_time_error_days": 121
+    },
+    {
+      "drawing_id": "drawing_0027",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.938,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 4,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 91.169,
+      "read_price": 2724.57,
+      "truth_price": 30850.93,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0517",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": false,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.8453,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 6,
+      "dimensions_read": 5,
+      "finish_recalled": 0,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 10.889,
+      "read_price": 3032.87,
+      "truth_price": 3403.48,
+      "lead_time_error_days": 87
+    },
+    {
+      "drawing_id": "drawing_0238",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": false,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.923,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 3,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 94.583,
+      "read_price": 670.43,
+      "truth_price": 12376.57,
+      "lead_time_error_days": 3
+    },
+    {
+      "drawing_id": "drawing_0223",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9426,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 2,
+      "finish_recalled": 3,
+      "finish_expected": 3,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 4,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [],
+      "truth_blocking": [],
+      "price_error_pct": 88.556,
+      "read_price": 357.37,
+      "truth_price": 3122.83,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0095",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9591,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 7,
+      "dimensions_read": 4,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 3.921,
+      "read_price": 1938.0,
+      "truth_price": 2017.09,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0030",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": false,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.9348,
+      "dimensions_recalled": 0,
+      "dimensions_expected": 5,
+      "dimensions_read": 3,
+      "finish_recalled": 2,
+      "finish_expected": 3,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 92.915,
+      "read_price": 608.84,
+      "truth_price": 8593.37,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0032",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": false,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.9444,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 6,
+      "dimensions_read": 2,
+      "finish_recalled": 0,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 73.404,
+      "read_price": 1077.24,
+      "truth_price": 4050.41,
+      "lead_time_error_days": 2
+    },
+    {
+      "drawing_id": "drawing_0432",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9483,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 3,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 0.0,
+      "read_price": 3231.08,
+      "truth_price": 3231.08,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0089",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.949,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 3,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 60.79,
+      "read_price": 336.65,
+      "truth_price": 858.58,
+      "lead_time_error_days": 36
+    },
+    {
+      "drawing_id": "drawing_0558",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9664,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 4,
+      "dimensions_read": 4,
+      "finish_recalled": 2,
+      "finish_expected": 2,
+      "gdt_frames_read": 1,
+      "gdt_frames_expected": 1,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 0.0,
+      "read_price": 975.6,
+      "truth_price": 975.6,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0104",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9448,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 7,
+      "dimensions_read": 4,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "auto_quote",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [],
+      "price_error_pct": 81.232,
+      "read_price": 605.99,
+      "truth_price": 3228.84,
+      "lead_time_error_days": 12
+    },
+    {
+      "drawing_id": "drawing_0142",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": false,
+        "quantity": true
+      },
+      "all_fields_correct": false,
+      "mean_confidence": 0.9583,
+      "dimensions_recalled": 3,
+      "dimensions_expected": 5,
+      "dimensions_read": 4,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 27.351,
+      "read_price": 5478.77,
+      "truth_price": 7541.44,
+      "lead_time_error_days": 2
+    },
+    {
+      "drawing_id": "drawing_0228",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9301,
+      "dimensions_recalled": 1,
+      "dimensions_expected": 3,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 2,
+      "gdt_frames_expected": 2,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "GDT_DATUM_MISSING",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 720.217,
+      "read_price": 7408.53,
+      "truth_price": 903.24,
+      "lead_time_error_days": 1
+    },
+    {
+      "drawing_id": "drawing_0250",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9667,
+      "dimensions_recalled": 4,
+      "dimensions_expected": 7,
+      "dimensions_read": 4,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY",
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 59.238,
+      "read_price": 673.49,
+      "truth_price": 1652.24,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0281",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9392,
+      "dimensions_recalled": 0,
+      "dimensions_expected": 7,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 1,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "truth_blocking": [
+        "TREATMENT_MATERIAL_INCOMPATIBLE"
+      ],
+      "price_error_pct": 94.221,
+      "read_price": 125.36,
+      "truth_price": 2169.39,
+      "lead_time_error_days": 63
+    },
+    {
+      "drawing_id": "drawing_0025",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9374,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 7,
+      "dimensions_read": 3,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 0,
+      "gdt_frames_expected": 0,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "MATERIAL_NOT_APPROVED"
+      ],
+      "truth_blocking": [
+        "MATERIAL_NOT_APPROVED"
+      ],
+      "price_error_pct": 79.296,
+      "read_price": 429.84,
+      "truth_price": 2076.12,
+      "lead_time_error_days": 0
+    },
+    {
+      "drawing_id": "drawing_0114",
+      "fields": {
+        "part_number": true,
+        "title": true,
+        "material": true,
+        "revision": true,
+        "scale": true,
+        "units": true,
+        "treatment": true,
+        "quantity": true
+      },
+      "all_fields_correct": true,
+      "mean_confidence": 0.9559,
+      "dimensions_recalled": 2,
+      "dimensions_expected": 4,
+      "dimensions_read": 2,
+      "finish_recalled": 1,
+      "finish_expected": 2,
+      "gdt_frames_read": 3,
+      "gdt_frames_expected": 3,
+      "read_decision": "escalate",
+      "truth_decision": "escalate",
+      "read_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "truth_blocking": [
+        "TOLERANCE_BELOW_CAPABILITY"
+      ],
+      "price_error_pct": 49.598,
+      "read_price": 4845.85,
+      "truth_price": 9614.49,
+      "lead_time_error_days": 1
+    }
+  ]
+}

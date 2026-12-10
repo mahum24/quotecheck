@@ -1,0 +1,53 @@
+{
+  "drawing": "drawing_0166",
+  "read": {
+    "part_number": "97430-02",
+    "material": "6061-T6 ALUMINUM",
+    "treatment": "ANODIZED TYPE II",
+    "units": "mm",
+    "quantity": 451,
+    "dimensions": [
+      {
+        "value": 303.0,
+        "unit": "mm",
+        "tolerance_mm": 0.05
+      },
+      {
+        "value": 415.6,
+        "unit": "mm",
+        "tolerance_mm": 0.01
+      }
+    ],
+    "surface_finish": [
+      "Ra 0.8 \u03bcm",
+      "Ra 1.6 \u03bcm"
+    ],
+    "confidence": {
+      "part_number": 0.998,
+      "material": 0.999,
+      "title": 0.972,
+      "revision": 0.986,
+      "scale": 0.998,
+      "treatment": 0.978,
+      "notes": 0.973,
+      "quantity": 0.973,
+      "dimensions": 0.724,
+      "units": 0.95,
+      "surface_finish": 0.952,
+      "gdt_callouts": 1.0
+    }
+  },
+  "quotation": {
+    "unit_price_gbp": 641.21,
+    "total_price_gbp": 289187.9,
+    "lead_time_days": 232,
+    "decision": "escalate",
+    "reasons": [
+      "TOLERANCE_BELOW_CAPABILITY: 415.6 mm at +/-0.0100 mm is tighter than the 0.033 mm cell capability.",
+      "low confidence on dimensions"
+    ],
+    "conditions": [
+      "QUANTITY_ABOVE_BATCH: 451 off is above the 400 batch limit for one release."
+    ]
+  }
+}
